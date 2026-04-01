@@ -1,0 +1,18 @@
+09:25:40 **** Incremental Build of configuration Debug for project bai1 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "bai1.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\Lab2-20260401T011041Z-3-001\Lab2\bai1\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="bai1.map" -Wl,--gc-sections -static -L"C:\Users\Vinh\Downloads\SDK\SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130/tools/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld.exe: warning: bai1.elf has a LOAD segment with RWX permissions
+Finished building target: bai1.elf
+ 
+arm-none-eabi-size  bai1.elf 
+arm-none-eabi-objdump -h -S bai1.elf  > "bai1.list"
+   text	   data	    bss	    dec	    hex	filename
+   1636	      8	   1568	   3212	    c8c	bai1.elf
+Finished building: default.size.stdout
+ 
+Finished building: bai1.list
+ 
+
+09:25:40 Build Finished. 0 errors, 1 warnings. (took 391ms)
+

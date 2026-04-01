@@ -1,0 +1,10 @@
+15:40:33 **** Incremental Build of configuration Debug for project headerfile ****
+make -j4 all 
+arm-none-eabi-size   headerfile.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1380	      8	   1568	   2956	    b8c	headerfile.elf
+Finished building: default.size.stdout
+ 
+
+15:40:34 Build Finished. 0 errors, 0 warnings. (took 359ms)
+
